@@ -1,0 +1,35 @@
+/*
+AI usage:
+Propmt: Can you make the background color 
+Response: ChatGPT provided the folowing code, body, h1, outpur and p
+My changes: Was the color and border
+Resoning: I didnt have time to code this part
+What code is AI: Everything that was listen in responce
+*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e6f0ff; /* light blue background */
+    color: #222;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    color: #0047ab; /* dark blue title */
+    font-size: 2em;
+}
+
+#output {
+    background-color: white;
+    border: 2px solid #0047ab;
+    border-radius: 10px;
+    padding: 20px;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+p {
+    line-height: 1.6;
+}

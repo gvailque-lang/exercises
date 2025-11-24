@@ -1,0 +1,22 @@
+.nice-block {
+    height: 40px;
+    overflow: hidden;
+    width: 100px;
+    padding: 10px;
+    background: pink;
+    margin: 20px;
+    transition: all 0.3s ease;
+}
+
+.more {
+    height: auto;
+    overflow: visible;
+}
+
+.nice-block span {
+    cursor: pointer;
+    color: darkviolet;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 5px;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Cycler</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="title">
+    <h1 id="title">Background Color Cycler</h1>
+    <p class="lead">
+      Click the button to change the page background to the next color in the list. 
+      When you reach the end, it starts over.
+    </p>
+
+    <div class="controls" aria-live="polite">
+      <button id="nextColor" aria-describedby="currentColor" type="button">Next color</button>
+      <div id="currentColor" class="color-label" aria-live="polite">red</div>
+    </div>
+
+    <footer class="small">
+      Colors: <code>red</code>, <code>orange</code>, <code>yellow</code>, <code>green</code>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
